@@ -60,7 +60,21 @@ npm install
 npm start
 ```
 
-Atau untuk development dengan auto-reload:
+### 🖥️ New: Web UI Interface
+
+Untuk pengalaman yang lebih visual dan modern, gunakan Web UI:
+
+```bash
+cd web-ui
+npm install # (Hanya pertama kali)
+npm run dev
+```
+
+Buka browser di: `http://localhost:5173`
+
+Lihat **ANTIGRAVITY_WORKFLOW.md** untuk panduan lengkap workflow menggunakan Web UI.
+
+Atau untuk CLI development dengan auto-reload:
 
 ```bash
 npm run dev

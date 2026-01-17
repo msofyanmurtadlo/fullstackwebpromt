@@ -15,6 +15,15 @@ Dengan menggunakan **Antigravity langsung**, Anda mendapatkan:
 
 ### **Step 1: Buka Web UI**
 
+Pastikan server Web UI berjalan:
+
+```bash
+cd web-ui
+npm run dev
+```
+
+Buka di browser:
+
 ```
 http://localhost:5173
 ```

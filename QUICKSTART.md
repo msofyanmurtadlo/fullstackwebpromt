@@ -12,7 +12,12 @@ npm install
 ### 2️⃣ Jalankan Aplikasi
 
 ```bash
+# Untuk CLI:
 npm start
+
+# Untuk Web UI:
+cd web-ui
+npm run dev
 ```
 
 ### 3️⃣ Ikuti Wizard

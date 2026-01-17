@@ -41,8 +41,14 @@ fullstack/
 ### 1️⃣ Jalankan Tool
 
 ```bash
+# Opsi A: CLI Tool
 cd fullstack
 npm start
+
+# Opsi B: Web UI (Recommended)
+cd web-ui
+npm run dev
+# Buka http://localhost:5173
 ```
 
 ### 2️⃣ Ikuti Wizard

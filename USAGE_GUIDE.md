@@ -8,6 +8,8 @@
 npm start
 ```
 
+> **Note:** Panduan ini menjelaskan penggunaan melalui **CLI Terminal**. Jika Anda menggunakan **Web UI**, silakan lihat [ANTIGRAVITY_WORKFLOW.md](./ANTIGRAVITY_WORKFLOW.md).
+
 ### 2. Pilih Menu
 
 Anda akan melihat menu utama:
