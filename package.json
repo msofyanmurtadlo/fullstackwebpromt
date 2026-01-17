@@ -1,0 +1,31 @@
+{
+  "name": "fullstack-ai-prompting-assistant",
+  "version": "1.0.0",
+  "description": "Sequential Prompting Assistant for Fullstack Web Development with AI",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "ai",
+    "prompting",
+    "fullstack",
+    "assistant",
+    "sequential"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12",
+    "ora": "^8.0.1",
+    "boxen": "^7.1.1",
+    "figlet": "^1.7.0",
+    "conf": "^12.0.0",
+    "marked": "^11.1.1",
+    "marked-terminal": "^7.0.0",
+    "uuid": "^9.0.1"
+  }
+}
